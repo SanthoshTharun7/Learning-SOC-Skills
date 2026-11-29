@@ -1,0 +1,3 @@
+PassiveDns
+| where ip == "182.45.67.89"
+| distinct domain;
