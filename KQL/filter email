@@ -1,0 +1,2 @@
+Emails 
+| where link has "domain_name"
