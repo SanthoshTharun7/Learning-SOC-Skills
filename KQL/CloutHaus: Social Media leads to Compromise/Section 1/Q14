@@ -1,0 +1,3 @@
+AuthenticationEvents
+| where src_ip == "10.10.0.3"
+| where timestamp > datetime("2025-04-03T00:00:00")
