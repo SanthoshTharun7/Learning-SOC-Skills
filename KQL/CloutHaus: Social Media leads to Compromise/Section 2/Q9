@@ -1,0 +1,4 @@
+Email
+| where sender contains "afomiya"
+| where subject contains "forward"
+| summarize EmailCount = count() by recipient
