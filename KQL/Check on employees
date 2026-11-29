@@ -1,0 +1,6 @@
+let _target = Email
+| where link has "betterlyrics4u.com"
+| distinct recipient;
+Employees
+| where email_addr in (_target)
+| summarize RoleCount = count() by role
