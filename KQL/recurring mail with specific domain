@@ -1,0 +1,3 @@
+Email
+| where link has "betterlyrics4u.com"
+| summarize sendercount = count() by sender
