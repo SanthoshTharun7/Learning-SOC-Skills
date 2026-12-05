@@ -1,0 +1,6 @@
+let variable_name_rename_me = Employees
+| where name has "Mary"
+| distinct username;
+AuthenticationEvents
+| where username in (variable_name_rename_me)
+| count
