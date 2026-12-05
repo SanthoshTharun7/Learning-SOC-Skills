@@ -1,0 +1,4 @@
+Email 
+| where sender has "weprinturstuff.com"
+| distinct sender
+| count
